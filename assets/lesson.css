@@ -134,3 +134,14 @@ ul.plain{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;m
 .tw table{border-collapse:collapse;width:100%;font-size:.92rem}
 .tw th,.tw td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 .tw thead th{background:var(--soft)}
+
+.gate{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.gate-box{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:14px;padding:24px;max-width:440px;width:100%;display:flex;flex-direction:column;gap:10px}
+.gate-box h2{font-size:1.4rem;color:var(--blue)}
+.gate-box p{margin:0;color:var(--muted)}
+.gate-box label{font-weight:600;font-size:.92rem;margin-top:4px}
+.gate-box input{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.gate-note{font-size:.82rem}
+.gate-err{color:var(--red)!important;font-weight:600;font-size:.9rem}
+.who{font-size:.8rem;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+.who-btn{background:none;border:0;padding:0;color:var(--blue);font-weight:600;text-decoration:underline}
